@@ -1,7 +1,5 @@
 <Solution>
-  <Folder Name="/Itens de Solução/">
-    <File Path="global.json" />
-  </Folder>
+  <Folder Name="/Itens de Solução/" />
   <Folder Name="/tests/">
 	<File Path="tests/Directory.Build.Props" />
 	<File Path="tests/Directory.Packages.props" />
